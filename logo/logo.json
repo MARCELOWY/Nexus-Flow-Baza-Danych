@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "schemaVersion": "1.0",
+    "lastUpdated": "2026-12-23T14:09:00Z",
+    "description": "Plik z danymi marki (nazwa firmy/aplikacji i link do logo)"
+  },
+  "brands": [
+    {
+      "name": "NVIDIA",
+      "logoUrl": "https://iprsoftwaremedia.com/219/files/202512/692f50553d6332b453bbc5c2_nvidia-logo-vert-blk/nvidia-logo-vert-blk_thmb.png?v=6390c37f-960b-42bd-a176-b51cfa6d7ba4"
+    }
+  ]
+}
