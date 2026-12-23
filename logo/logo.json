@@ -1,13 +1,145 @@
 {
   "meta": {
-    "schemaVersion": "1.0",
-    "lastUpdated": "2026-12-23T14:09:00Z",
-    "description": "Plik z danymi marki (nazwa firmy/aplikacji i link do logo)"
+    "schemaVersion": "1.2",
+    "lastUpdated": "2026-12-23T14:13:00Z",
+    "description": "Plik z danymi marek podzespołów (CPU, płyty główne, GPU, RAM, dyski) oraz systemu Windows"
   },
-  "brands": [
-    {
-      "name": "NVIDIA",
-      "logoUrl": "https://iprsoftwaremedia.com/219/files/202512/692f50553d6332b453bbc5c2_nvidia-logo-vert-blk/nvidia-logo-vert-blk_thmb.png?v=6390c37f-960b-42bd-a176-b51cfa6d7ba4"
-    }
-  ]
+  "brands": {
+    "cpu": [
+      {
+        "name": "Intel",
+        "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Intel_logo_%282006-2020%29.svg/3840px-Intel_logo_%282006-2020%29.svg.png?utm_source=pl.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+      },
+      {
+        "name": "AMD",
+        "logoUrl": "https://cdn.worldvectorlogo.com/logos/9dcaf6e3-c366-432c-a087-d118f2ccb126/amd-5.svg"
+      }
+    ],
+    "motherboard": [
+      {
+        "name": "ASUS",
+        "logoUrl": "https://images.icon-icons.com/2699/PNG/512/asus_logo_icon_168565.png"
+      },
+      {
+        "name": "MSI",
+        "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Msi-Logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+      },
+      {
+        "name": "Gigabyte",
+        "logoUrl": ""
+      },
+      {
+        "name": "ASRock",
+        "logoUrl": ""
+      },
+      {
+        "name": "Biostar",
+        "logoUrl": ""
+      }
+    ],
+    "gpu": [
+      {
+        "name": "NVIDIA",
+        "logoUrl": "https://iprsoftwaremedia.com/219/files/202512/692f50553d6332b453bbc5c2_nvidia-logo-vert-blk/nvidia-logo-vert-blk_thmb.png?v=6390c37f-960b-42bd-a176-b51cfa6d7ba4"
+      },
+      {
+        "name": "AMD",
+        "logoUrl": ""
+      },
+      {
+        "name": "Intel",
+        "logoUrl": ""
+      }
+    ],
+    "ram": [
+      {
+        "name": "Corsair",
+        "logoUrl": ""
+      },
+      {
+        "name": "Kingston",
+        "logoUrl": ""
+      },
+      {
+        "name": "G.Skill",
+        "logoUrl": ""
+      },
+      {
+        "name": "Crucial",
+        "logoUrl": ""
+      },
+      {
+        "name": "GOODRAM",
+        "logoUrl": ""
+      },
+      {
+        "name": "Lexar",
+        "logoUrl": ""
+      },
+      {
+        "name": "Patriot",
+        "logoUrl": ""
+      },
+      {
+        "name": "TeamGroup",
+        "logoUrl": ""
+      },
+      {
+        "name": "ADATA",
+        "logoUrl": ""
+      }
+    ],
+    "storage": [
+      {
+        "name": "Samsung",
+        "logoUrl": ""
+      },
+      {
+        "name": "Western Digital (WD)",
+        "logoUrl": ""
+      },
+      {
+        "name": "Seagate",
+        "logoUrl": ""
+      },
+      {
+        "name": "Kingston",
+        "logoUrl": ""
+      },
+      {
+        "name": "Crucial",
+        "logoUrl": ""
+      },
+      {
+        "name": "Lexar",
+        "logoUrl": ""
+      },
+      {
+        "name": "GOODRAM",
+        "logoUrl": ""
+      },
+      {
+        "name": "Kioxia",
+        "logoUrl": ""
+      },
+      {
+        "name": "SK hynix",
+        "logoUrl": ""
+      },
+      {
+        "name": "ADATA",
+        "logoUrl": ""
+      },
+      {
+        "name": "SanDisk",
+        "logoUrl": ""
+      }
+    ],
+    "os": [
+      {
+        "name": "Windows",
+        "logoUrl": ""
+      }
+    ]
+  }
 }
