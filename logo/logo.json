@@ -1,6 +1,6 @@
 {
   "meta": {
-    "schemaVersion": "1.2",
+    "schemaVersion": "2.0",
     "lastUpdated": "2026-12-23T14:13:00Z",
     "description": "Plik z danymi marek podzespołów (CPU, płyty główne, GPU, RAM, dyski) oraz systemu Windows"
   },
@@ -54,91 +54,91 @@
     "ram": [
       {
         "name": "Corsair",
-        "logoUrl": ""
+        "logoUrl": "https://cwsmgmt.corsair.com/press/CORSAIRLogo2020_stack_K.png"
       },
       {
         "name": "Kingston",
-        "logoUrl": ""
+        "logoUrl": "https://logos-world.net/wp-content/uploads/2020/11/Kingston-Emblem.png"
       },
       {
         "name": "G.Skill",
-        "logoUrl": ""
+        "logoUrl": "https://www.freelogovectors.net/wp-content/uploads/2022/03/gskill_logo_freelogovectors.net_.png"
       },
       {
         "name": "Crucial",
-        "logoUrl": ""
+        "logoUrl": "https://1000logos.net/wp-content/uploads/2020/05/Crucial-Logo-2007.png"
       },
       {
         "name": "GOODRAM",
-        "logoUrl": ""
+        "logoUrl": "https://www.goodram.com/wp-content/uploads/GOODRAM-LOGO-BASIC-B.png"
       },
       {
         "name": "Lexar",
-        "logoUrl": ""
+        "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Lexar.png?utm_source=pl.wikipedia.org&utm_campaign=index&utm_content=original"
       },
       {
         "name": "Patriot",
-        "logoUrl": ""
+        "logoUrl": "https://images.seeklogo.com/logo-png/26/1/patriot-memory-logo-png_seeklogo-260125.png"
       },
       {
         "name": "TeamGroup",
-        "logoUrl": ""
+        "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4RrMYT4zh9OQRWtmo8ilDPBVykbKmbDjqDaanN3Ury_AyOp2jWjc8eQxm&s=10"
       },
       {
         "name": "ADATA",
-        "logoUrl": ""
+        "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/ADATA_Technology_logo_svg.png?utm_source=pl.wikipedia.org&utm_campaign=index&utm_content=original"
       }
     ],
     "storage": [
       {
         "name": "Samsung",
-        "logoUrl": ""
+        "logoUrl": "https://images.samsung.com/is/image/samsung/assets/global/about-us/brand/logo/mo/360_197_1.png?$720_N_PNG$"
       },
       {
         "name": "Western Digital (WD)",
-        "logoUrl": ""
+        "logoUrl": "https://i.pinimg.com/736x/fa/62/c0/fa62c0cc3097c716b16b444b7b5855f7.jpg"
       },
       {
         "name": "Seagate",
-        "logoUrl": ""
+        "logoUrl": "https://www.seagate.com/content/dam/seagate/assets/stories/media-assets/company-logos/seagate_PMS_stacked_pos.png/_jcr_content/renditions/1-1-medium-416x416.png"
       },
       {
         "name": "Kingston",
-        "logoUrl": ""
+        "logoUrl": "https://logos-world.net/wp-content/uploads/2020/11/Kingston-Emblem.png"
       },
       {
         "name": "Crucial",
-        "logoUrl": ""
+        "logoUrl": "https://1000logos.net/wp-content/uploads/2020/05/Crucial-Logo-2007.png"
       },
       {
         "name": "Lexar",
-        "logoUrl": ""
+        "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Lexar.png?utm_source=pl.wikipedia.org&utm_campaign=index&utm_content=original"
       },
       {
         "name": "GOODRAM",
-        "logoUrl": ""
+        "logoUrl": "https://www.goodram.com/wp-content/uploads/GOODRAM-LOGO-BASIC-B.png"
       },
       {
         "name": "Kioxia",
-        "logoUrl": ""
+        "logoUrl": "https://zstor.de/images/Manufacturer/KIOXIA/KIOXIA_Toshiba_SSD_Enterprise_NVMe_SAS_Logo.png"
       },
       {
         "name": "SK hynix",
-        "logoUrl": ""
+        "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUgIKNSj2RPrNbnQvupgxSGRC0YBjCM3jwcUQMcSzH4g&s=10"
       },
       {
         "name": "ADATA",
-        "logoUrl": ""
+        "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/ADATA_Technology_logo_svg.png?utm_source=pl.wikipedia.org&utm_campaign=index&utm_content=original"
       },
       {
         "name": "SanDisk",
-        "logoUrl": ""
+        "logoUrl": "https://brandingmonitor.pl/wp-content/uploads/2025/01/nowe-logo-sandisk-2025-rebranding.jpg"
       }
     ],
     "os": [
       {
         "name": "Windows",
-        "logoUrl": ""
+        "logoUrl": "https://voxar.pl/wp-content/uploads/2016/04/Niebieskie-logo-Windows-10-na-bialym-tle.jpg"
       }
     ]
   }
