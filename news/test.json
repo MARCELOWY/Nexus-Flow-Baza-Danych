@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "schemaVersion": "1.0",
+    "lastUpdated": "2026-12-23T13:50:00Z",
+    "description": "Plik z newsami i narzędziami do aplikacji (centrum Windows / GitHub)"
+  },
+  "news": [
+    {
+      "id": "news-001",
+      "title": "Wydano nową wersję narzędzia do optymalizacji Windowsa",
+      "summary": "Nowa aktualizacja dodaje szybszą obsługę winget, nowe skrypty PowerShell oraz tryb ciemny.",
+      "content": "Pełna treść wpisu... Możesz tu opisać szczegóły aktualizacji, listę zmian (changelog) lub krótką instrukcję jak użyć nowego narzędzia w systemie Windows.",
+      "category": "Windows",
+      "tags": [
+        "windows",
+        "winget",
+        "optymalizacja",
+        "open-source"
+      ],
+      "publishedAt": "2026-12-23T12:00:00Z",
+      "pinned": true,
+      "author": {
+        "name": "Jan Kowalski",
+        "handle": "@jankowalski",
+        "avatarUrl": "https://example.com/avatars/jan.png",
+        "profileUrl": "https://github.com/jankowalski"
+      },
+      "imageUrl": "https://example.com/images/win-tool-cover.png",
+      "links": [
+        {
+          "label": "Pobierz z GitHub",
+          "url": "https://github.com/przyklad/repo/releases/latest",
+          "type": "primary",
+          "icon": "download"
+        },
+        {
+          "label": "Zobacz kod",
+          "url": "https://github.com/przyklad/repo",
+          "type": "secondary",
+          "icon": "github"
+        }
+      ]
+    },
+    {
+      "id": "news-002",
+      "title": "Przydatny skrypt do czyszczenia plików tymczasowych",
+      "summary": "Prosta komenda PowerShell, która bezpiecznie zwalnia miejsce na dysku systemowym.",
+      "content": "Pełna treść wpisu z wyjaśnieniem działania skryptu oraz linkiem do dokumentacji Microsoftu.",
+      "category": "Narzędzia",
+      "tags": [
+        "powershell",
+        "skrypt",
+        "poradnik"
+      ],
+      "publishedAt": "2026-12-22T18:30:00Z",
+      "pinned": false,
+      "author": {
+        "name": "Anna Nowak",
+        "handle": "@annanowak",
+        "avatarUrl": "https://example.com/avatars/anna.png",
+        "profileUrl": "https://github.com/annanowak"
+      },
+      "imageUrl": "",
+      "links": [
+        {
+          "label": "Czytaj więcej",
+          "url": "https://example.com/poradnik-powershell",
+          "type": "primary",
+          "icon": "external-link"
+        },
+        {
+          "label": "Dokumentacja",
+          "url": "https://learn.microsoft.com/powershell/",
+          "type": "outline",
+          "icon": "book"
+        }
+      ]
+    }
+  ]
+}
