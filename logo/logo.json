@@ -1,6 +1,6 @@
 {
   "meta": {
-    "schemaVersion": "2.0",
+    "schemaVersion": "2.1",
     "lastUpdated": "2026-12-23T14:13:00Z",
     "description": "Plik z danymi marek podzespołów (CPU, płyty główne, GPU, RAM, dyski) oraz systemu Windows"
   },
@@ -139,6 +139,12 @@
       {
         "name": "Windows",
         "logoUrl": "https://voxar.pl/wp-content/uploads/2016/04/Niebieskie-logo-Windows-10-na-bialym-tle.jpg"
+      }
+    ],
+    "apps": [
+      {
+        "name": "Discord",
+        "logoUrl": "https://assets-global.website-files.com/6257adef93867e50d84d30e2/636e0a6a49cf127bf92de1e2_icon_clyde_blurple_RGB.png"
       }
     ]
   }
