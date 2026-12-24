@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "schemaVersion": "1.0",
+    "lastUpdated": "2026-12-24T11:48:00Z",
+    "description": "Plik z listą projektów do aplikacji (linki do pobrania, wersje, ikony, banery, README.md, weryfikacja Nexus Flow)"
+  },
+  "projects": [
+    {
+      "id": "nexus-client",
+      "title": "Nexus Client",
+      "description": "Nowoczesny klient stworzony w ramach ekosystemu Nexus. Szybki, lekki i dopasowany do systemu Windows.",
+      "verifiedByNexusFlow": true,
+      "tags": [
+        "windows",
+        "client",
+        "open-source",
+        "nexus"
+      ],
+      "iconUrl": "",
+      "bannerUrl": "",
+      "themeColor": "#6366f1",
+      "repoUrl": "https://github.com/MARCELOWY/Nexus-Client",
+      "websiteUrl": "https://nexussclient.netlify.app/",
+      "releasesUrl": "https://github.com/MARCELOWY/Nexus-Client/releases",
+      "downloadUrl": "https://github.com/MARCELOWY/Nexus-Client/releases/latest",
+      "readmeUrl": "https://raw.githubusercontent.com/MARCELOWY/Nexus-Client/main/README.md"
+    },
+    {
+      "id": "przyklad-projektu-2",
+      "title": "Nazwa Drugiego Projektu",
+      "description": "Krótki opis drugiego projektu.",
+      "verifiedByNexusFlow": false,
+      "tags": [
+        "tools",
+        "utility"
+      ],
+      "iconUrl": "",
+      "bannerUrl": "",
+      "themeColor": "#0ea5e9",
+      "repoUrl": "",
+      "websiteUrl": "",
+      "releasesUrl": "",
+      "downloadUrl": "",
+      "readmeUrl": ""
+    }
+  ]
+}
