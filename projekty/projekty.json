@@ -1,6 +1,6 @@
 {
   "meta": {
-    "schemaVersion": "1.0",
+    "schemaVersion": "1.1",
     "lastUpdated": "2026-12-24T11:48:00Z",
     "description": "Plik z listą projektów do aplikacji (linki do pobrania, wersje, ikony, banery, README.md, weryfikacja Nexus Flow)"
   },
@@ -8,40 +8,21 @@
     {
       "id": "nexus-client",
       "title": "Nexus Client",
-      "description": "Nowoczesny klient stworzony w ramach ekosystemu Nexus. Szybki, lekki i dopasowany do systemu Windows.",
+      "description": "Nexus Client jest tworzonym od podstaw oprogramowaniem do uruchamiania gry Minecraft, będącym bezpośrednim następcą DarkMC Launcher. Celem projektu jest zapewnienie stabilnego działania, uporządkowanego interfejsu oraz wsparcia dla aktualnych wersji gry i silników modyfikacji.",
       "verifiedByNexusFlow": true,
       "tags": [
-        "windows",
-        "client",
-        "open-source",
-        "nexus"
+        "Windows",
+        "Client",
+        "Nexus"
       ],
-      "iconUrl": "",
-      "bannerUrl": "",
-      "themeColor": "#6366f1",
+      "iconUrl": "https://nexussclient.netlify.app/logo.png",
+      "bannerUrl": "https://raw.githubusercontent.com/MARCELOWY/Nexus-Client/main/assets/main-banner.png",
+      "themeColor": "#8b3ccd",
       "repoUrl": "https://github.com/MARCELOWY/Nexus-Client",
       "websiteUrl": "https://nexussclient.netlify.app/",
       "releasesUrl": "https://github.com/MARCELOWY/Nexus-Client/releases",
       "downloadUrl": "https://github.com/MARCELOWY/Nexus-Client/releases/latest",
       "readmeUrl": "https://raw.githubusercontent.com/MARCELOWY/Nexus-Client/main/README.md"
-    },
-    {
-      "id": "przyklad-projektu-2",
-      "title": "Nazwa Drugiego Projektu",
-      "description": "Krótki opis drugiego projektu.",
-      "verifiedByNexusFlow": false,
-      "tags": [
-        "tools",
-        "utility"
-      ],
-      "iconUrl": "",
-      "bannerUrl": "",
-      "themeColor": "#0ea5e9",
-      "repoUrl": "",
-      "websiteUrl": "",
-      "releasesUrl": "",
-      "downloadUrl": "",
-      "readmeUrl": ""
     }
   ]
 }
