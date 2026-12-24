@@ -1,8 +1,30 @@
 {
   "meta": {
-    "schemaVersion": "1.0",
+    "schemaVersion": "1.1",
     "description": "Ten plik wrzuć na GitHub. Aplikacja pobiera go z linku w assets/theme.json."
   },
   "activeTheme": "christmas",
-  "availableThemes": ["normal", "christmas", "halloween", "newyear"]
+  "availableThemes": [
+    "normal",
+    "christmas",
+    "halloween",
+    "newyear",
+    "valentine",
+    "easter",
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "schedule": {
+    "christmas": "12-10..12-29",
+    "newyear":   "12-30..01-05",
+    "winter":    "01-06..02-09, 12-01..12-09",
+    "valentine": "02-10..02-16",
+    "easter":    "03-25..04-22",
+    "spring":    "03-01..05-31",
+    "summer":    "06-01..08-31",
+    "autumn":    "09-01..11-30",
+    "halloween": "10-20..11-02"
+  }
 }
