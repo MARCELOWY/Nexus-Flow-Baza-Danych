@@ -22,7 +22,9 @@
       "websiteUrl": "https://nexussclient.netlify.app/",
       "releasesUrl": "https://github.com/MARCELOWY/Nexus-Client/releases",
       "downloadUrl": "https://github.com/MARCELOWY/Nexus-Client/releases/latest",
-      "readmeUrl": "https://raw.githubusercontent.com/MARCELOWY/Nexus-Client/main/README.md"
+      "readmeUrl": "https://raw.githubusercontent.com/MARCELOWY/Nexus-Client/main/README.md",
+      "showInstructions": false,
+      "instructions": []
     },
         {
       "id": "milenium",
@@ -41,7 +43,30 @@
       "websiteUrl": "https://steambrew.app/",
       "releasesUrl": "https://github.com/SteamClientHomebrew/Millennium/releases",
       "downloadUrl": "https://github.com/SteamClientHomebrew/Installer/releases/latest/download/MillenniumInstaller-Windows.exe",
-      "readmeUrl": "https://raw.githubusercontent.com/SteamClientHomebrew/Millennium/main/README.md"
+      "readmeUrl": "https://raw.githubusercontent.com/SteamClientHomebrew/Millennium/main/README.md",
+      "showInstructions": false,
+      "instructions": []
+    },
+            {
+      "id": "vencord",
+      "title": "Vencord",
+      "description": "Najurokliwsza modyfikacja klienta Discord.",
+      "verifiedByNexusFlow": true,
+      "tags": [
+        "Windows",
+        "Discord",
+        "Open-Source"
+      ],
+      "iconUrl": "https://techwiser.com/wp-content/uploads/2024/10/Install-Vencord-app.webp",
+      "bannerUrl": "https://raw.githubusercontent.com/somer-100png/Vencord-Tools-Plugins-Pack-Custom-Themes-Utilities-Guides-for-Discord-Enhancement/main/assets/logo.png",
+      "themeColor": "#eb7396",
+      "repoUrl": "https://github.com/Vendicated/Vencord",
+      "websiteUrl": "https://vencord.dev/",
+      "releasesUrl": "https://github.com/Vencord/Installer/releases/",
+      "downloadUrl": "https://github.com/Vencord/Installer/releases/latest/download/VencordInstaller.exe",
+      "readmeUrl": "https://raw.githubusercontent.com/Vencord/Installer/main/README.md",
+      "showInstructions": false,
+      "instructions": []
     }
   ]
 }
