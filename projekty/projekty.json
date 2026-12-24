@@ -23,6 +23,25 @@
       "releasesUrl": "https://github.com/MARCELOWY/Nexus-Client/releases",
       "downloadUrl": "https://github.com/MARCELOWY/Nexus-Client/releases/latest",
       "readmeUrl": "https://raw.githubusercontent.com/MARCELOWY/Nexus-Client/main/README.md"
+    },
+        {
+      "id": "milenium",
+      "title": "Steam Milenium",
+      "description": "Brama o otwartym kodzie źródłowym, prowadząca do lepszych wrażeń z korzystania z klienta Steam®.",
+      "verifiedByNexusFlow": true,
+      "tags": [
+        "Windows",
+        "Steam",
+        "Open-Source"
+      ],
+      "iconUrl": "https://avatars.githubusercontent.com/u/161794947?v=4",
+      "bannerUrl": "https://raw.githubusercontent.com/Plyxen/steam-rice/9cb5bd5e2b3c610446c0f836509c20ceea7668ae/assets/bigpicture.webp",
+      "themeColor": "#FFFFFF",
+      "repoUrl": "https://github.com/SteamClientHomebrew/Millennium",
+      "websiteUrl": "https://steambrew.app/",
+      "releasesUrl": "https://github.com/SteamClientHomebrew/Millennium/releases",
+      "downloadUrl": "https://github.com/SteamClientHomebrew/Installer/releases/latest/download/MillenniumInstaller-Windows.exe",
+      "readmeUrl": "https://raw.githubusercontent.com/SteamClientHomebrew/Millennium/blob/main/README.md"
     }
   ]
 }
