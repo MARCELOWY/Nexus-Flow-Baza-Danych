@@ -41,7 +41,7 @@
       "websiteUrl": "https://steambrew.app/",
       "releasesUrl": "https://github.com/SteamClientHomebrew/Millennium/releases",
       "downloadUrl": "https://github.com/SteamClientHomebrew/Installer/releases/latest/download/MillenniumInstaller-Windows.exe",
-      "readmeUrl": "https://raw.githubusercontent.com/SteamClientHomebrew/Millennium/blob/main/README.md"
+      "readmeUrl": "https://raw.githubusercontent.com/SteamClientHomebrew/Millennium/main/README.md"
     }
   ]
 }
